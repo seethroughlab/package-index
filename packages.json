@@ -9,6 +9,15 @@
       "url": "https://github.com/vivid-project/vivid-glitch",
       "category": "audio",
       "tags": ["glitch", "stutter", "effects", "creative"]
+    },
+    {
+      "name": "vivid-cef",
+      "description": "CEF browser operator — render HTML/CSS/JS/WebGL as GPU textures",
+      "version": "0.1.0",
+      "author": "Jeff",
+      "url": "https://github.com/seethroughlab/vivid-cef",
+      "category": "gpu",
+      "tags": ["browser", "cef", "html", "webgl"]
     }
   ]
 }
