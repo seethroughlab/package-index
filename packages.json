@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "packages": [
+    {
+      "name": "vivid-glitch",
+      "description": "Creative audio glitch effects — stutter, tape stop, beat repeat, scratch, and more",
+      "version": "1.0.0",
+      "author": "Jeff",
+      "url": "https://github.com/vivid-project/vivid-glitch",
+      "category": "audio",
+      "tags": ["glitch", "stutter", "effects", "creative"]
+    }
+  ]
+}
